@@ -14,11 +14,10 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vedansh Dubey, Marketing &amp; Business Development portfolio">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0F141C" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0C2326">
 <script>try{var t=localStorage.getItem("vd-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="canonical" href="https://vedansh448.github.io/VedanshDubey.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D6293E'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='%23fff' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C2326'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' fill='%23E8A86A' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
 <style>
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 body{margin:0}
@@ -32,31 +31,27 @@ img{max-width:100%}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 :root{
-  --bg:#F7F7F5; --surface:#FFFFFF; --ink:#334155; --muted:#5B6B80; --line:#E2E4E9;
-  --accent:#C4233A; --accent-ink:#FFFFFF; --accent-soft:#FBEAEC;
+  color-scheme:dark;
+  --bg:#0C2326; --surface:#133A40; --ink:#F4EFE8; --muted:#A9BDBA; --line:#22474C;
+  --accent:#E8A86A; --accent-ink:#0C2326; --accent-soft:#2A3A33;
+  --glow:radial-gradient(60vw 50vw at 95% 8%,rgba(31,85,96,.85),transparent 60%),radial-gradient(45vw 35vw at 88% 62%,rgba(222,158,92,.26),transparent 60%),radial-gradient(40vw 35vw at 100% 88%,rgba(107,47,87,.55),transparent 60%);
   --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body:"Instrument Sans", "Segoe UI", system-ui, sans-serif;
   --mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
   --ease:cubic-bezier(.2,.7,.2,1);
   --gutter:clamp(16px,5vw,56px);
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    color-scheme:dark;
-    --bg:#0F141C; --surface:#172030; --ink:#E2E4E9; --muted:#94A3B8; --line:#263245;
-    --accent:#F04A5C; --accent-ink:#0F141C; --accent-soft:#2A1A24;
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme:dark;
-  --bg:#0F141C; --surface:#172030; --ink:#E2E4E9; --muted:#94A3B8; --line:#263245;
-  --accent:#F04A5C; --accent-ink:#0F141C; --accent-soft:#2A1A24;
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#EEF3F2; --surface:#FFFFFF; --ink:#0C2326; --muted:#4A6064; --line:#D3DFDD;
+  --accent:#9A5518; --accent-ink:#FFFFFF; --accent-soft:#F6E9DC;
+  --glow:radial-gradient(60vw 50vw at 95% 8%,rgba(31,85,96,.16),transparent 60%),radial-gradient(45vw 35vw at 88% 62%,rgba(222,158,92,.18),transparent 60%),radial-gradient(40vw 35vw at 100% 88%,rgba(107,47,87,.12),transparent 60%);
 }
 
 *{box-sizing:border-box}
 main{overflow-x:clip}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;transition:background .4s var(--ease),color .4s var(--ease)}
+body{background:var(--glow),var(--bg);background-attachment:fixed;color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;transition:background .4s var(--ease),color .4s var(--ease)}
 a{color:inherit}
 [id]{scroll-margin-top:76px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
@@ -301,7 +296,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="pitch">Marketer with an MSc from Warwick Business School and hands-on experience in <em>creator partnerships</em>, short-form content and campaign reporting.</p>
     <div class="cta">
       <a class="btn primary" href="#work">See my work <span class="arr" aria-hidden="true">→</span></a>
-      <a class="btn" href="https://www.linkedin.com/in/vedansh-dubey-5a77a7310" target="_blank" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span></a>
+      <a class="btn" data-goatcounter-click="linkedin" href="https://www.linkedin.com/in/vedansh-dubey-5a77a7310" target="_blank" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span></a>
     </div>
 
     <div class="metrics">
@@ -326,8 +321,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <p class="lede">Greggs has overtaken Costa as the UK’s largest branded coffee operator. My 12-week plan gives Costa one occasion it can own: the weekday 2–5pm break.</p>
           <p class="why">It covers the situation analysis, creative platform, channel budget, rollout to 2,700 stores and a test-versus-control measurement plan, with clear rules for when to scale it or kill it. Harvard referenced from public sources.</p>
           <div class="cta">
-            <a class="btn primary" href="costa-take-five/">Read the full report <span class="arr" aria-hidden="true">→</span></a>
-            <a class="btn" href="costa-take-five/Costa-Take-Five-Vedansh-Dubey.pdf" target="_blank" rel="noopener">PDF version <span class="arr" aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span></a>
+            <a class="btn primary" data-goatcounter-click="costa-report" href="costa-take-five/">Read the full report <span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn" data-goatcounter-click="costa-pdf" href="costa-take-five/Costa-Take-Five-Vedansh-Dubey.pdf" target="_blank" rel="noopener">PDF version <span class="arr" aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span></a>
           </div>
         </div>
         <div>
@@ -483,9 +478,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <h2 class="reveal">Let’s talk about your <span>next campaign.</span></h2>
       <div class="contact-row reveal">
         <a class="email" id="email" href="mailto:vedanshdubey888@gmail.com">vedanshdubey888@gmail.com</a>
-        <a class="btn primary" href="mailto:vedanshdubey888@gmail.com">Email me</a>
-        <button class="btn" id="copy-btn" type="button">Copy email</button>
-        <a class="btn" href="https://www.linkedin.com/in/vedansh-dubey-5a77a7310" target="_blank" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span></a>
+        <a class="btn primary" data-goatcounter-click="email-me" href="mailto:vedanshdubey888@gmail.com">Email me</a>
+        <button class="btn" data-goatcounter-click="copy-email" id="copy-btn" type="button">Copy email</button>
+        <a class="btn" data-goatcounter-click="linkedin" href="https://www.linkedin.com/in/vedansh-dubey-5a77a7310" target="_blank" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span></a>
         <span class="copied" id="copied" role="status">Copied to clipboard</span>
       </div>
     </div>
@@ -507,10 +502,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   try{ var saved = localStorage.getItem('vd-theme'); if(saved) root.setAttribute('data-theme', saved); }catch(e){}
   document.getElementById('theme-toggle').addEventListener('click', function(){
     var b = this; b.classList.remove('swing'); void b.offsetWidth; b.classList.add('swing');
-    var cur = root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var cur = root.getAttribute('data-theme') || 'dark';
     var next = cur === 'dark' ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
-    document.querySelectorAll('meta[name=theme-color]').forEach(function(m){ m.setAttribute('content', next === 'dark' ? '#0F141C' : '#F7F7F5'); m.removeAttribute('media'); });
+    document.querySelectorAll('meta[name=theme-color]').forEach(function(m){ m.setAttribute('content', next === 'dark' ? '#0C2326' : '#EEF3F2'); });
     try{ localStorage.setItem('vd-theme', next); }catch(e){}
   });
 
@@ -580,5 +575,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 })();
 </script>
 
+<script data-goatcounter="https://vedanshdubey.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
